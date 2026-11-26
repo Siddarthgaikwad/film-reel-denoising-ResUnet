@@ -51,8 +51,8 @@ ML denoising image/
 ### 1. Installation
 Clone the repository and install required packages:
 ```bash
-git clone https://github.com/<YOUR-USERNAME>/<YOUR-REPO-NAME>.git
-cd <YOUR-REPO-NAME>
+git clone https://github.com/Siddarthgaikwad/film-reel-denoising-ResUnet.git
+cd film-reel-denoising-ResUnet
 pip install -r requirements.txt
 ```
 
